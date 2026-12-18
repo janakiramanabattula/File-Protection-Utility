@@ -1,0 +1,2 @@
+This is my File Protection Utility project.
+I am testing password-based file encryption.
